@@ -12,9 +12,9 @@ Product marketer who builds. I ship small AI products with Claude and Claude Cod
 
 **[PMM Skills](https://github.com/luqiu01/pmm-skills)**: six product marketing skills for Claude and Claude Code (battlecard, launch brief, positioning, win/loss, release notes, copy review), with evals that fail on invented proof
 
-**[Seatwise](https://seatwise.luciamakes.com)**: free tool that generates banquet seating charts from a guest list and seating rules
+**[Seatwise](https://seatwise.luciamakes.com)**: free tool that generates banquet seating charts from a guest list and seating rules. [Code](https://github.com/luqiu01/seatwise)
 
-**[Shotdar](https://shotdar.luciamakes.com)**: guide to 555 photo spots in 13 U.S. cities, with a photo-personality quiz
+**[Shotdar](https://shotdar.luciamakes.com)**: guide to 555 photo spots in 13 U.S. cities, with a photo-personality quiz. [Code](https://github.com/luqiu01/shotdar)
 
 #### Writing and work samples
 
